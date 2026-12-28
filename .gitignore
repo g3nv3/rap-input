@@ -1,0 +1,9 @@
+/dist/
+key.txt
+*.exe
+*.next
+*.wav
+*.pcm
+*.mp3
+*.zip
+.env*
